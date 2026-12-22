@@ -29,7 +29,7 @@ const CLASS_FEATURES = [
 const REQUESTER_BENEFITS = [
   "일반 공개 전 우선 안내",
   "우선 신청 기회",
-  "10,000원 할인 혜택",
+  "할인 혜택",
 ];
 
 const PROCESS_STEPS = [
@@ -77,6 +77,8 @@ export default function TourPage() {
 
   const selectedStatus = getRegionStatus(selectedRegion);
   const isActiveSelected = selectedStatus === "active";
+
+  console.log("[전국투어] 요청자 혜택 문구", REQUESTER_BENEFITS);
 
   const regionValue = useMemo(() => {
     if (selectedRegion === "기타") {
